@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="48" fill="#0A0706" stroke="#C7922E" stroke-width="2"/>
+  <circle cx="50" cy="50" r="42" stroke="#C7922E" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2 2"/>
+  <path d="M50 18 L52 24 L58 25 L53 29 L55 35 L50 31 L45 35 L47 29 L42 25 L48 24 Z" fill="#C7922E"/>
+  <text x="50" y="65" font-family="'Cinzel Decorative', serif" font-size="28" font-weight="bold" fill="#F7F0DF" text-anchor="middle" letter-spacing="1">JJ</text>
+  <path d="M32 74 Q50 82 68 74" stroke="#C7922E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+</svg>

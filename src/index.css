@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --gold-primary: #C7922E;
+    --gold-light: #F7F0DF;
+    --onyx-bg: #0A0706;
+  }
+
+  body {
+    background-color: #0A0706;
+    color: #F3ECE2;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  /* Custom Royal Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0706;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #462C0B;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C7922E;
+  }
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #FFF6E5 0%, #E3C585 30%, #C7922E 70%, #845716 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-crimson-gradient {
+    background: linear-gradient(135deg, #FFA7B5 0%, #A62438 60%, #6E1020 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .bg-glass-card {
+    background: rgba(22, 18, 16, 0.65);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(199, 146, 46, 0.18);
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+
+  .bg-glass-card-hover {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .bg-glass-card-hover:hover {
+    border-color: rgba(199, 146, 46, 0.45);
+    box-shadow: 0 25px 50px -12px rgba(199, 146, 46, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+    transform: translateY(-3px);
+  }
+
+  .jali-pattern-bg {
+    background-image: radial-gradient(circle at 1px 1px, rgba(199, 146, 46, 0.12) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  .mandala-border {
+    border-image: linear-gradient(to bottom, rgba(199, 146, 46, 0.4), transparent) 1;
+  }
+}
+
+/* Subtle Royal Diya Glow Animation */
+@keyframes diya-flicker {
+  0%, 100% { opacity: 0.85; transform: scale(1); filter: drop-shadow(0 0 15px rgba(251, 140, 0, 0.4)); }
+  50% { opacity: 1; transform: scale(1.04); filter: drop-shadow(0 0 25px rgba(251, 140, 0, 0.7)); }
+}
+
+.animate-diya {
+  animation: diya-flicker 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
